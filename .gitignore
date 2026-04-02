@@ -1,0 +1,5 @@
+.venv/
+output/
+*.session
+*.session-journal
+__pycache__/
